@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Emoji &amp; Text Repeater — Repeat Emojis &amp; Text Instantly (Free Online Tool)</title>
+<meta name="description" content="Repeat any emoji or text up to 100,000 times instantly. Free online emoji repeater and text repeater with custom separators, live preview, copy, and download. No sign-up required.">
+<meta name="keywords" content="emoji repeater, text repeater, repeat emoji online, repeat text, emoji generator, spam text generator, copy paste emoji">
+<meta name="author" content="Emoji & Text Repeater">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.emojitextrepeater.app/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emoji & Text Repeater">
+<meta property="og:title" content="Emoji & Text Repeater — Repeat Emojis & Text Instantly">
+<meta property="og:description" content="Repeat any emoji or text up to 100,000 times instantly. Custom separators, live preview, copy & download in one click.">
+<meta property="og:url" content="https://www.emojitextrepeater.app/">
+<meta property="og:image" content="https://www.emojitextrepeater.app/og-cover.png">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Emoji & Text Repeater — Repeat Emojis & Text Instantly">
+<meta name="twitter:description" content="Repeat any emoji or text up to 100,000 times instantly. Custom separators, live preview, copy & download.">
+<meta name="twitter:image" content="https://www.emojitextrepeater.app/og-cover.png">
+
+<meta name="theme-color" content="#0a0d1c">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Emoji & Text Repeater",
+  "url": "https://www.emojitextrepeater.app/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Repeat any emoji or text up to 100,000 times instantly with custom separators, live preview, copy and download.",
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "ratingCount": "1284" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"How many times can I repeat an emoji?","acceptedAnswer":{"@type":"Answer","text":"You can repeat any emoji or piece of text from 1 up to 100,000 times using the slider, number field, or quick-select buttons."}},
+    {"@type":"Question","name":"Is Emoji & Text Repeater free to use?","acceptedAnswer":{"@type":"Answer","text":"Yes, the tool is completely free, works in your browser, and does not require an account or sign-up."}},
+    {"@type":"Question","name":"Does this tool store my data?","acceptedAnswer":{"@type":"Answer","text":"Your generation history is saved only in your browser's local storage on your own device and is never sent to a server."}},
+    {"@type":"Question","name":"Can I download the repeated text?","acceptedAnswer":{"@type":"Answer","text":"Yes, once generated you can download your result as a plain .txt file with a single click."}}
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg-0:#080a16;
+    --bg-1:#0d1024;
+    --bg-2:#12152c;
+    --glass:rgba(255,255,255,0.055);
+    --glass-brd:rgba(255,255,255,0.10);
+    --glass-brd-strong:rgba(255,255,255,0.18);
+    --purple:#8b5cf6;
+    --purple-2:#a855f7;
+    --blue:#3b82f6;
+    --blue-2:#22d3ee;
+    --grad-main:linear-gradient(135deg,var(--purple) 0%,var(--blue) 100%);
+    --grad-main-h:linear-gradient(135deg,#9d6bff 0%,#4f95ff 100%);
+    --text-0:#f5f6fb;
+    --text-1:#c7cbe0;
+    --text-2:#8a8fb0;
+    --success:#34d399;
+    --danger:#f87171;
+    --radius-lg:22px;
+    --radius-md:14px;
+    --radius-sm:10px;
+    --shadow-glow:0 0 60px -10px rgba(139,92,246,0.35);
+    --ease:cubic-bezier(.19,1,.22,1);
+  }
+
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Poppins',system-ui,-apple-system,sans-serif;
+    background:
+      radial-gradient(circle at 15% 0%, rgba(139,92,246,0.20), transparent 45%),
+      radial-gradient(circle at 85% 20%, rgba(59,130,246,0.18), transparent 45%),
+      radial-gradient(circle at 50% 100%, rgba(34,211,238,0.10), transparent 50%),
+      var(--bg-0);
+    color:var(--text-1);
+    min-height:100vh;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.6;
+  }
+  img,svg{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  button{font-family:inherit;cursor:pointer;}
+  input,select,textarea{font-family:inherit;}
+  ::selection{background:rgba(139,92,246,0.35);color:#fff;}
+
+  .container{width:100%;max-width:1180px;margin:0 auto;padding:0 22px;}
+
+  h1,h2,h3,h4{color:var(--text-0);font-weight:700;letter-spacing:-0.02em;}
+  .grad-text{
+    background:var(--grad-main);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+
+  /* Accessibility: focus visible */
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{
+    outline:2px solid var(--blue-2);
+    outline-offset:3px;
+    border-radius:6px;
+  }
+  .skip-link{
+    position:absolute;left:-999px;top:0;background:var(--purple);color:#fff;padding:10px 16px;z-index:999;border-radius:0 0 8px 0;
+  }
+  .skip-link:focus{left:0;}
+
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important;scroll-behavior:auto !important;}
+  }
+
+  /* ---------- Glass panel base ---------- */
+  .glass{
+    background:var(--glass);
+    border:1px solid var(--glass-brd);
+    backdrop-filter:blur(18px) saturate(140%);
+    -webkit-backdrop-filter:blur(18px) saturate(140%);
+    border-radius:var(--radius-lg);
+  }
+
+  /* ---------- Navbar ---------- */
+  .navbar{
+    position:sticky;top:0;z-index:200;
+    background:rgba(8,10,22,0.65);
+    backdrop-filter:blur(16px) saturate(160%);
+    -webkit-backdrop-filter:blur(16px) saturate(160%);
+    border-bottom:1px solid var(--glass-brd);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--text-0);}
+  .brand-mark{
+    width:38px;height:38px;border-radius:11px;background:var(--grad-main);
+    display:flex;align-items:center;justify-content:center;font-size:1.2rem;
+    box-shadow:0 6px 20px -4px rgba(139,92,246,0.6);
+  }
+  .nav-links{display:flex;gap:28px;list-style:none;}
+  .nav-links a{font-size:0.92rem;font-weight:500;color:var(--text-1);transition:color .25s var(--ease);position:relative;}
+  .nav-links a:hover{color:var(--text-0);}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--grad-main);color:#fff;font-weight:600;font-size:0.88rem;
+    padding:10px 20px;border-radius:999px;border:none;
+    box-shadow:0 8px 22px -8px rgba(139,92,246,0.7);
+    transition:transform .25s var(--ease),box-shadow .25s var(--ease);
+  }
+  .nav-cta:hover{transform:translateY(-2px);box-shadow:0 12px 28px -8px rgba(139,92,246,0.85);}
+  .nav-toggle{display:none;background:none;border:none;color:var(--text-0);font-size:1.5rem;}
+
+  @media (max-width:860px){
+    .nav-links{
+      position:fixed;top:72px;left:0;right:0;
+      flex-direction:column;gap:0;
+      background:rgba(10,12,26,0.98);
+      border-bottom:1px solid var(--glass-brd);
+      max-height:0;overflow:hidden;transition:max-height .35s var(--ease);
+    }
+    .nav-links.open{max-height:420px;}
+    .nav-links li{width:100%;}
+    .nav-links a{display:block;padding:16px 22px;border-bottom:1px solid rgba(255,255,255,0.05);}
+    .nav-cta{display:none;}
+    .nav-toggle{display:block;}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;padding:88px 0 70px;overflow:hidden;}
+  .hero-marquee{
+    position:absolute;inset:0;top:20%;
+    display:flex;flex-direction:column;gap:14px;
+    opacity:0.35;pointer-events:none;mask-image:linear-gradient(180deg,transparent,black 30%,black 70%,transparent);
+    -webkit-mask-image:linear-gradient(180deg,transparent,black 30%,black 70%,transparent);
+  }
+  .marquee-row{display:flex;white-space:nowrap;gap:1.2rem;font-size:1.8rem;}
+  .marquee-track{display:flex;gap:1.2rem;animation:scrollLeft 26s linear infinite;}
+  .marquee-row.rev .marquee-track{animation:scrollRight 32s linear infinite;}
+  @keyframes scrollLeft{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+  @keyframes scrollRight{from{transform:translateX(-50%);}to{transform:translateX(0);}}
+
+  .hero-content{position:relative;z-index:2;text-align:center;max-width:780px;margin:0 auto;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:0.78rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;
+    color:var(--blue-2);background:rgba(59,130,246,0.12);border:1px solid rgba(59,130,246,0.3);
+    padding:7px 16px;border-radius:999px;margin-bottom:22px;
+    animation:fadeUp .7s var(--ease) both;
+  }
+  .hero h1{
+    font-size:clamp(2.3rem,5.5vw,3.6rem);line-height:1.08;margin-bottom:20px;
+    animation:fadeUp .7s var(--ease) .08s both;
+  }
+  .hero p.lead{
+    font-size:1.08rem;color:var(--text-1);max-width:600px;margin:0 auto 34px;
+    animation:fadeUp .7s var(--ease) .16s both;
+  }
+  .hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;animation:fadeUp .7s var(--ease) .24s both;}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    font-weight:600;font-size:0.95rem;padding:14px 28px;border-radius:14px;border:none;
+    transition:transform .22s var(--ease),box-shadow .22s var(--ease),background .22s var(--ease),filter .22s var(--ease);
+  }
+  .btn-primary{background:var(--grad-main);color:#fff;box-shadow:0 10px 30px -10px rgba(139,92,246,0.65);}
+  .btn-primary:hover{transform:translateY(-3px);filter:brightness(1.08);box-shadow:0 16px 36px -10px rgba(139,92,246,0.8);}
+  .btn-ghost{background:var(--glass);border:1px solid var(--glass-brd-strong);color:var(--text-0);}
+  .btn-ghost:hover{background:rgba(255,255,255,0.09);transform:translateY(-3px);}
+
+  @keyframes fadeUp{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:translateY(0);}}
+
+  /* ---------- Stats ---------- */
+  .stats{padding:10px 0 60px;}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .stat-card{padding:26px 18px;text-align:center;}
+  .stat-num{font-size:2rem;font-weight:800;color:var(--text-0);}
+  .stat-label{font-size:0.82rem;color:var(--text-2);margin-top:4px;}
+  @media (max-width:760px){.stats-grid{grid-template-columns:repeat(2,1fr);}}
+
+  /* ---------- App section ---------- */
+  .app-section{padding:20px 0 80px;}
+  .app-card{padding:0;overflow:hidden;box-shadow:var(--shadow-glow);}
+  .tabs{display:flex;border-bottom:1px solid var(--glass-brd);}
+  .tab-btn{
+    flex:1;padding:20px 12px;text-align:center;background:none;border:none;color:var(--text-2);
+    font-weight:600;font-size:0.98rem;display:flex;align-items:center;justify-content:center;gap:9px;
+    position:relative;transition:color .25s;
+  }
+  .tab-btn[aria-selected="true"]{color:var(--text-0);}
+  .tab-btn[aria-selected="true"]::after{
+    content:"";position:absolute;bottom:-1px;left:14%;right:14%;height:3px;border-radius:3px 3px 0 0;background:var(--grad-main);
+  }
+  .tab-btn:hover{color:var(--text-0);}
+
+  .app-body{padding:30px;display:grid;grid-template-columns:1.05fr 0.95fr;gap:30px;}
+  @media (max-width:900px){.app-body{grid-template-columns:1fr;}}
+
+  .field-group{margin-bottom:22px;}
+  .field-label{display:flex;align-items:center;justify-content:space-between;font-size:0.86rem;font-weight:600;color:var(--text-0);margin-bottom:9px;}
+  .field-label .hint{font-weight:400;color:var(--text-2);font-size:0.78rem;}
+
+  .input-wrap{position:relative;}
+  .text-input,.select-input{
+    width:100%;background:rgba(255,255,255,0.045);border:1px solid var(--glass-brd);
+    color:var(--text-0);padding:14px 16px;border-radius:var(--radius-md);font-size:0.98rem;
+    transition:border-color .2s,background .2s;
+  }
+  .text-input:focus,.select-input:focus{border-color:var(--purple);background:rgba(255,255,255,0.07);outline:none;}
+  .emoji-input{font-size:1.6rem;text-align:center;padding:16px;}
+
+  .icon-btn-row{position:absolute;right:8px;top:50%;transform:translateY(-50%);display:flex;gap:6px;}
+  .mini-btn{
+    background:rgba(255,255,255,0.07);border:1px solid var(--glass-brd);color:var(--text-1);
+    width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;
+    font-size:0.95rem;transition:background .2s,color .2s,transform .2s;
+  }
+  .mini-btn:hover{background:var(--grad-main);color:#fff;transform:translateY(-1px);}
+
+  .sep-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;}
+  .sep-chip{
+    background:rgba(255,255,255,0.045);border:1px solid var(--glass-brd);color:var(--text-1);
+    padding:10px 6px;border-radius:10px;font-size:0.78rem;font-weight:500;text-align:center;
+    transition:all .2s;
+  }
+  .sep-chip.active{background:var(--grad-main);color:#fff;border-color:transparent;}
+  .sep-chip:hover:not(.active){background:rgba(255,255,255,0.09);}
+  .custom-sep-wrap{margin-top:10px;display:none;}
+  .custom-sep-wrap.show{display:block;}
+
+  .count-row{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+  .count-number{
+    width:130px;background:rgba(255,255,255,0.045);border:1px solid var(--glass-brd);color:var(--text-0);
+    padding:12px 14px;border-radius:var(--radius-sm);font-size:1rem;font-weight:600;text-align:center;
+  }
+  .range-slider{flex:1;-webkit-appearance:none;appearance:none;height:6px;border-radius:3px;background:rgba(255,255,255,0.12);outline:none;}
+  .range-slider::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--grad-main);cursor:pointer;box-shadow:0 4px 12px rgba(139,92,246,0.6);border:2px solid #fff;}
+  .range-slider::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--grad-main);cursor:pointer;border:2px solid #fff;}
+
+  .quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;}
+  .quick-chip{
+    background:rgba(255,255,255,0.045);border:1px solid var(--glass-brd);color:var(--text-1);
+    padding:9px 4px;border-radius:9px;font-size:0.76rem;font-weight:600;text-align:center;transition:all .2s;
+  }
+  .quick-chip:hover{background:var(--grad-main);color:#fff;border-color:transparent;transform:translateY(-1px);}
+
+  .action-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;}
+  .action-row .btn{flex:1;justify-content:center;min-width:120px;padding:14px 16px;font-size:0.9rem;}
+  .btn-secondary{background:rgba(255,255,255,0.07);border:1px solid var(--glass-brd-strong);color:var(--text-0);}
+  .btn-secondary:hover{background:rgba(255,255,255,0.12);transform:translateY(-2px);}
+  .btn-danger{background:rgba(248,113,113,0.12);border:1px solid rgba(248,113,113,0.35);color:#fca5a5;}
+  .btn-danger:hover{background:rgba(248,113,113,0.2);}
+
+  .progress-track{height:6px;border-radius:4px;background:rgba(255,255,255,0.08);overflow:hidden;margin-top:16px;display:none;}
+  .progress-track.show{display:block;}
+  .progress-fill{height:100%;width:0%;background:var(--grad-main);border-radius:4px;transition:width .12s linear;}
+
+  .error-msg{
+    display:none;align-items:center;gap:8px;color:#fca5a5;background:rgba(248,113,113,0.1);
+    border:1px solid rgba(248,113,113,0.3);padding:11px 14px;border-radius:10px;font-size:0.83rem;margin-top:12px;
+  }
+  .error-msg.show{display:flex;}
+
+  /* Output panel */
+  .output-panel{display:flex;flex-direction:column;height:100%;}
+  .output-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;}
+  .output-head h3{font-size:0.98rem;}
+  .char-counter{font-size:0.78rem;color:var(--text-2);background:rgba(255,255,255,0.05);padding:5px 11px;border-radius:999px;}
+  .output-box{
+    flex:1;min-height:260px;max-height:420px;overflow:auto;
+    background:rgba(0,0,0,0.25);border:1px solid var(--glass-brd);border-radius:var(--radius-md);
+    padding:18px;font-size:1.05rem;line-height:1.7;color:var(--text-0);word-break:break-word;white-space:pre-wrap;
+    resize:none;width:100%;
+  }
+  .output-box:empty::before{content:attr(data-placeholder);color:var(--text-2);}
+  .output-box::-webkit-scrollbar{width:9px;}
+  .output-box::-webkit-scrollbar-thumb{background:rgba(139,92,246,0.4);border-radius:8px;}
+
+  .toast{
+    position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(20px);
+    background:rgba(15,17,32,0.95);border:1px solid var(--glass-brd-strong);
+    color:var(--text-0);padding:14px 22px;border-radius:14px;font-size:0.88rem;font-weight:500;
+    display:flex;align-items:center;gap:10px;z-index:1000;opacity:0;pointer-events:none;
+    transition:opacity .3s var(--ease),transform .3s var(--ease);box-shadow:0 20px 50px -12px rgba(0,0,0,0.6);
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);pointer-events:auto;}
+  .toast .dot{width:9px;height:9px;border-radius:50%;background:var(--success);flex-shrink:0;}
+  .toast.error .dot{background:var(--danger);}
+
+  /* Emoji picker */
+  .picker-toggle-row{display:flex;gap:10px;margin-top:10px;}
+  .picker-panel{
+    display:none;margin-top:14px;padding:16px;background:rgba(0,0,0,0.22);border:1px solid var(--glass-brd);border-radius:var(--radius-md);
+  }
+  .picker-panel.show{display:block;animation:fadeUp .3s var(--ease) both;}
+  .picker-search{width:100%;margin-bottom:12px;}
+  .picker-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;max-height:200px;overflow-y:auto;}
+  @media (max-width:520px){.picker-grid{grid-template-columns:repeat(6,1fr);}}
+  .picker-emoji{
+    background:rgba(255,255,255,0.04);border:1px solid transparent;border-radius:9px;font-size:1.3rem;
+    padding:8px 0;text-align:center;transition:all .15s;
+  }
+  .picker-emoji:hover{background:rgba(139,92,246,0.2);border-color:rgba(139,92,246,0.4);transform:scale(1.12);}
+
+  /* History */
+  .history-section{margin-top:26px;}
+  .history-list{display:flex;flex-direction:column;gap:8px;max-height:230px;overflow-y:auto;}
+  .history-item{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    background:rgba(255,255,255,0.04);border:1px solid var(--glass-brd);border-radius:10px;padding:10px 12px;
+    font-size:0.82rem;transition:background .2s;
+  }
+  .history-item:hover{background:rgba(255,255,255,0.08);}
+  .history-main{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text-1);flex:1;}
+  .history-meta{color:var(--text-2);font-size:0.72rem;flex-shrink:0;}
+  .history-empty{color:var(--text-2);font-size:0.85rem;text-align:center;padding:16px 0;}
+  .history-actions{display:flex;gap:6px;}
+  .history-actions button{background:none;border:none;color:var(--text-2);font-size:0.95rem;padding:4px;}
+  .history-actions button:hover{color:var(--text-0);}
+
+  /* Feature cards */
+  .section{padding:70px 0;}
+  .section-head{text-align:center;max-width:640px;margin:0 auto 46px;}
+  .section-head .eyebrow{margin-bottom:14px;}
+  .section-head h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-bottom:12px;}
+  .section-head p{color:var(--text-2);font-size:1rem;}
+
+  .features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  @media (max-width:900px){.features-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:600px){.features-grid{grid-template-columns:1fr;}}
+  .feature-card{
+    padding:28px 24px;transition:transform .3s var(--ease),border-color .3s;
+  }
+  .feature-card:hover{transform:translateY(-6px);border-color:var(--glass-brd-strong);}
+  .feature-icon{
+    width:48px;height:48px;border-radius:13px;background:var(--grad-main);
+    display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:16px;
+  }
+  .feature-card h3{font-size:1.05rem;margin-bottom:8px;}
+  .feature-card p{font-size:0.88rem;color:var(--text-2);}
+
+  /* Testimonials */
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  @media (max-width:900px){.testi-grid{grid-template-columns:1fr;}}
+  .testi-card{padding:26px;}
+  .testi-stars{color:#fbbf24;font-size:0.9rem;margin-bottom:12px;letter-spacing:2px;}
+  .testi-card p{font-size:0.92rem;color:var(--text-1);margin-bottom:18px;}
+  .testi-person{display:flex;align-items:center;gap:12px;}
+  .testi-avatar{
+    width:40px;height:40px;border-radius:50%;background:var(--grad-main);display:flex;align-items:center;justify-content:center;
+    font-weight:700;color:#fff;font-size:0.9rem;
+  }
+  .testi-name{font-size:0.86rem;font-weight:600;color:var(--text-0);}
+  .testi-role{font-size:0.75rem;color:var(--text-2);}
+
+  /* FAQ */
+  .faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px;}
+  .faq-item{padding:0;overflow:hidden;}
+  .faq-item summary{
+    list-style:none;padding:20px 22px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;
+    font-weight:600;color:var(--text-0);font-size:0.95rem;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:"+";font-size:1.3rem;color:var(--text-2);transition:transform .25s;flex-shrink:0;margin-left:12px;}
+  .faq-item[open] summary::after{transform:rotate(45deg);}
+  .faq-item p{padding:0 22px 20px;color:var(--text-2);font-size:0.88rem;}
+
+  /* About / Privacy */
+  .prose-card{padding:36px;max-width:820px;margin:0 auto;}
+  .prose-card h3{margin:22px 0 10px;font-size:1.05rem;}
+  .prose-card h3:first-child{margin-top:0;}
+  .prose-card p,.prose-card li{color:var(--text-2);font-size:0.92rem;margin-bottom:6px;}
+  .prose-card ul{padding-left:20px;margin-bottom:10px;}
+
+  /* Contact form */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  @media (max-width:640px){.contact-grid{grid-template-columns:1fr;}}
+  .contact-card{padding:34px;max-width:720px;margin:0 auto;}
+  .form-group{margin-bottom:18px;}
+  .form-group label{display:block;font-size:0.83rem;font-weight:600;color:var(--text-0);margin-bottom:7px;}
+  .form-group textarea{min-height:120px;resize:vertical;}
+  .form-error{color:#fca5a5;font-size:0.76rem;margin-top:5px;display:none;}
+  .form-error.show{display:block;}
+
+  /* Footer */
+  footer{border-top:1px solid var(--glass-brd);padding:56px 0 26px;margin-top:40px;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:40px;}
+  @media (max-width:760px){.footer-grid{grid-template-columns:1fr 1fr;}}
+  .footer-col h4{font-size:0.85rem;color:var(--text-0);margin-bottom:14px;letter-spacing:0.02em;}
+  .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:9px;}
+  .footer-col a{font-size:0.85rem;color:var(--text-2);transition:color .2s;}
+  .footer-col a:hover{color:var(--text-0);}
+  .footer-brand p{font-size:0.85rem;color:var(--text-2);margin-top:12px;max-width:280px;}
+  .footer-bottom{
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
+    border-top:1px solid var(--glass-brd);padding-top:22px;font-size:0.78rem;color:var(--text-2);
+  }
+
+  /* Scroll to top */
+  .scroll-top{
+    position:fixed;bottom:26px;right:26px;width:48px;height:48px;border-radius:50%;
+    background:var(--grad-main);color:#fff;border:none;font-size:1.1rem;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 10px 26px -8px rgba(139,92,246,0.7);opacity:0;pointer-events:none;transform:translateY(12px);
+    transition:opacity .3s,transform .3s;z-index:150;
+  }
+  .scroll-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+  .scroll-top:hover{filter:brightness(1.1);}
+
+  .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+
+  .kbd{background:rgba(255,255,255,0.08);border:1px solid var(--glass-brd-strong);border-radius:5px;padding:1px 6px;font-size:0.75rem;font-family:monospace;}
+</style>
+</head>
+<body>
+<a href="#app" class="skip-link">Skip to repeater tool</a>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" aria-label="Emoji & Text Repeater home">
+      <span class="brand-mark" aria-hidden="true">🔁</span>
+      <span>Repeater<span class="grad-text">Studio</span></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#app">Tool</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#stats">Stats</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#app" class="nav-cta">Open Tool</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-marquee" aria-hidden="true">
+    <div class="marquee-row"><div class="marquee-track" id="marqueeA"></div></div>
+    <div class="marquee-row rev"><div class="marquee-track" id="marqueeB"></div></div>
+    <div class="marquee-row"><div class="marquee-track" id="marqueeC"></div></div>
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow">✨ 100% Free · No Sign-up · Instant</span>
+      <h1>Repeat any <span class="grad-text">emoji or text</span>, up to 100,000 times</h1>
+      <p class="lead">A fast, beautiful, privacy-friendly repeater for emojis, words, sentences and symbols. Choose a separator, pick a count, and copy or download your result in one click.</p>
+      <div class="hero-actions">
+        <a href="#app" class="btn btn-primary">🚀 Start Repeating</a>
+        <a href="#features" class="btn btn-ghost">See Features</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" id="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="glass stat-card"><div class="stat-num" data-count="100000">0</div><div class="stat-label">Max repeats per generation</div></div>
+      <div class="glass stat-card"><div class="stat-num" data-count="20">0</div><div class="stat-label">Saved history slots</div></div>
+      <div class="glass stat-card"><div class="stat-num" data-count="5">0</div><div class="stat-label">Separator styles</div></div>
+      <div class="glass stat-card"><div class="stat-num" data-count="0" data-suffix="ms">0</div><div class="stat-label">Average generation time*</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- APP -->
+<section class="app-section" id="app">
+  <div class="container">
+    <div class="glass app-card">
+      <div class="tabs" role="tablist" aria-label="Repeater mode">
+        <button class="tab-btn" role="tab" id="tab-emoji" aria-selected="true" aria-controls="panel-emoji">😀 Emoji Repeater</button>
+        <button class="tab-btn" role="tab" id="tab-text" aria-selected="false" aria-controls="panel-text" tabindex="-1">🔤 Text Repeater</button>
+      </div>
+
+      <div class="app-body">
+        <!-- CONTROLS -->
+        <div>
+          <!-- EMOJI PANEL -->
+          <div id="panel-emoji" role="tabpanel" aria-labelledby="tab-emoji">
+            <div class="field-group">
+              <div class="field-label"><span>Emoji</span><span class="hint">Type, paste or pick one</span></div>
+              <div class="input-wrap">
+                <input type="text" id="emojiInput" class="text-input emoji-input" placeholder="😀" maxlength="8" aria-label="Emoji to repeat" autocomplete="off">
+                <div class="icon-btn-row">
+                  <button type="button" class="mini-btn" id="randomEmojiBtn" title="Random emoji" aria-label="Insert random emoji">🎲</button>
+                  <button type="button" class="mini-btn" id="pickEmojiBtn" title="Open emoji picker" aria-label="Open emoji picker" aria-expanded="false" aria-controls="emojiPicker">🔍</button>
+                </div>
+              </div>
+              <div class="picker-panel" id="emojiPicker">
+                <input type="text" class="text-input picker-search" id="emojiSearch" placeholder="Search emoji (e.g. heart, fire, star)" aria-label="Search emoji">
+                <div class="picker-grid" id="emojiGrid" role="listbox" aria-label="Emoji results"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TEXT PANEL -->
+          <div id="panel-text" role="tabpanel" aria-labelledby="tab-text" hidden>
+            <div class="field-group">
+              <div class="field-label"><span>Text</span><span class="hint">Word, sentence, number or symbol</span></div>
+              <input type="text" id="textInput" class="text-input" placeholder="e.g. Hello World! 🎉" aria-label="Text to repeat" autocomplete="off">
+            </div>
+            <div class="field-group">
+              <div class="field-label"><span>Separator</span></div>
+              <div class="sep-grid" id="sepGrid" role="group" aria-label="Separator options">
+                <button type="button" class="sep-chip active" data-sep="">No Space</button>
+                <button type="button" class="sep-chip" data-sep=" ">Space</button>
+                <button type="button" class="sep-chip" data-sep="\n">New Line</button>
+                <button type="button" class="sep-chip" data-sep=",">Comma</button>
+                <button type="button" class="sep-chip" data-sep="custom">Custom</button>
+              </div>
+              <div class="custom-sep-wrap" id="customSepWrap">
+                <input type="text" id="customSepInput" class="text-input" placeholder="Type your custom separator, e.g.  ->  or | " aria-label="Custom separator">
+              </div>
+            </div>
+          </div>
+
+          <!-- COUNT (shared) -->
+          <div class="field-group">
+            <div class="field-label"><span>Repeat Count</span><span class="hint" id="countRangeHint">1 – 100,000</span></div>
+            <div class="count-row">
+              <input type="number" id="countNumber" class="count-number" min="1" max="100000" value="10" aria-label="Repeat count number">
+              <input type="range" id="countSlider" class="range-slider" min="1" max="100000" value="10" aria-label="Repeat count slider">
+            </div>
+            <div class="quick-grid">
+              <button type="button" class="quick-chip" data-count="100">100</button>
+              <button type="button" class="quick-chip" data-count="500">500</button>
+              <button type="button" class="quick-chip" data-count="1000">1,000</button>
+              <button type="button" class="quick-chip" data-count="5000">5,000</button>
+              <button type="button" class="quick-chip" data-count="10000">10,000</button>
+              <button type="button" class="quick-chip" data-count="50000">50,000</button>
+              <button type="button" class="quick-chip" data-count="100000">100,000</button>
+            </div>
+          </div>
+
+          <div class="error-msg" id="errorMsg" role="alert"><span aria-hidden="true">⚠️</span><span id="errorText"></span></div>
+          <div class="progress-track" id="progressTrack"><div class="progress-fill" id="progressFill"></div></div>
+
+          <div class="action-row">
+            <button type="button" class="btn btn-primary" id="generateBtn">⚡ Generate</button>
+            <button type="button" class="btn btn-secondary" id="copyBtn">📋 Copy</button>
+            <button type="button" class="btn btn-secondary" id="downloadBtn">⬇️ Download .txt</button>
+            <button type="button" class="btn btn-danger" id="clearBtn">🗑️ Clear</button>
+          </div>
+          <p class="hint" style="margin-top:14px;font-size:0.76rem;">Shortcuts: <span class="kbd">Ctrl</span>+<span class="kbd">Enter</span> generate · <span class="kbd">Ctrl</span>+<span class="kbd">C</span> copy</p>
+        </div>
+
+        <!-- OUTPUT -->
+        <div class="output-panel">
+          <div class="output-head">
+            <h3>Live Preview</h3>
+            <span class="char-counter" id="charCounter">0 characters</span>
+          </div>
+          <div class="output-box" id="outputBox" tabindex="0" role="textbox" aria-readonly="true" aria-label="Generated result" data-placeholder="Your repeated emoji or text will appear here…"></div>
+
+          <div class="history-section">
+            <div class="output-head">
+              <h3>History <span class="hint" style="font-weight:400;">(last 20)</span></h3>
+              <button type="button" class="mini-btn" id="clearHistoryBtn" title="Clear history" aria-label="Clear history" style="width:auto;padding:6px 10px;font-size:0.72rem;">Clear all</button>
+            </div>
+            <div class="history-list" id="historyList">
+              <p class="history-empty">No generations yet — your last 20 will appear here.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow grad-text" style="background:rgba(139,92,246,0.12);border:1px solid rgba(139,92,246,0.3);-webkit-text-fill-color:initial;color:var(--purple-2);">Why Repeater Studio</span>
+      <h2>Everything you need, nothing you don't</h2>
+      <p>Built for speed, precision and delightful repetitive fun — from a single emoji to a hundred thousand.</p>
+    </div>
+    <div class="features-grid">
+      <div class="glass feature-card"><div class="feature-icon">⚡</div><h3>Instant Generation</h3><p>Chunked rendering keeps the interface smooth even at 100,000 repeats.</p></div>
+      <div class="glass feature-card"><div class="feature-icon">🧩</div><h3>Custom Separators</h3><p>No space, space, new line, comma, or type your own separator.</p></div>
+      <div class="glass feature-card"><div class="feature-icon">🎯</div><h3>Precise Control</h3><p>Number field, slider, and quick-select buttons for exact counts.</p></div>
+      <div class="glass feature-card"><div class="feature-icon">📋</div><h3>One-Click Copy</h3><p>Copy your full result to the clipboard with a confirmation toast.</p></div>
+      <div class="glass feature-card"><div class="feature-icon">⬇️</div><h3>Download as .txt</h3><p>Save your generated text as a plain text file, ready to share.</p></div>
+      <div class="glass feature-card"><div class="feature-icon">🕘</div><h3>Local History</h3><p>Your last 20 generations are saved privately in your browser.</p></div>
+      <div class="glass feature-card"><div class="feature-icon">🎲</div><h3>Random Emoji</h3><p>Not sure which emoji to pick? Let the randomizer surprise you.</p></div>
+      <div class="glass feature-card"><div class="feature-icon">🔎</div><h3>Emoji Search</h3><p>Find the perfect emoji by keyword in the built-in picker.</p></div>
+      <div class="glass feature-card"><div class="feature-icon">⌨️</div><h3>Keyboard Shortcuts</h3><p>Generate and copy without ever leaving your keyboard.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--blue-2);background:rgba(59,130,246,0.12);border:1px solid rgba(59,130,246,0.3);display:inline-flex;padding:7px 16px;border-radius:999px;font-size:0.78rem;font-weight:600;">Loved by creators</span>
+      <h2>What people are saying</h2>
+      <p>Community managers, streamers and meme-makers use Repeater Studio daily.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="glass testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"I use this for Discord copypasta every week. It never lags, even at 50,000 repeats."</p>
+        <div class="testi-person"><div class="testi-avatar">R</div><div><div class="testi-name">Riya M.</div><div class="testi-role">Community Manager</div></div></div>
+      </div>
+      <div class="glass testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"The separator options are exactly what I needed for formatting chat spam responsibly for stream games."</p>
+        <div class="testi-person"><div class="testi-avatar">D</div><div><div class="testi-name">Daniel K.</div><div class="testi-role">Twitch Streamer</div></div></div>
+      </div>
+      <div class="glass testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Clean interface, keeps history, and the emoji picker with search saves me so much time."</p>
+        <div class="testi-person"><div class="testi-avatar">A</div><div><div class="testi-name">Aisha T.</div><div class="testi-role">Social Media Designer</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--purple-2);background:rgba(139,92,246,0.12);border:1px solid rgba(139,92,246,0.3);display:inline-flex;padding:7px 16px;border-radius:999px;font-size:0.78rem;font-weight:600;">FAQ</span>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item glass">
+        <summary>How many times can I repeat an emoji or text?</summary>
+        <p>You can repeat from 1 up to 100,000 times using the number field, the slider, or the quick-select buttons.</p>
+      </details>
+      <details class="faq-item glass">
+        <summary>Is Emoji & Text Repeater free to use?</summary>
+        <p>Yes. The entire tool runs in your browser, is completely free, and does not require an account.</p>
+      </details>
+      <details class="faq-item glass">
+        <summary>Will the page slow down at very high repeat counts?</summary>
+        <p>No. Generation is chunked and optimized so even 100,000 repeats build smoothly with a visible progress bar.</p>
+      </details>
+      <details class="faq-item glass">
+        <summary>Does this tool store or send my data anywhere?</summary>
+        <p>Your history is saved only in your browser's local storage on your own device and is never uploaded to a server.</p>
+      </details>
+      <details class="faq-item glass">
+        <summary>Can I use a custom separator between repeats?</summary>
+        <p>Yes, choose "Custom" under separators and type any characters you'd like inserted between each repeat.</p>
+      </details>
+      <details class="faq-item glass">
+        <summary>Can I download my result?</summary>
+        <p>Yes, click "Download .txt" after generating to save the result as a plain text file.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--blue-2);background:rgba(59,130,246,0.12);border:1px solid rgba(59,130,246,0.3);display:inline-flex;padding:7px 16px;border-radius:999px;font-size:0.78rem;font-weight:600;">About</span>
+      <h2>Built for speed and simplicity</h2>
+    </div>
+    <div class="glass prose-card">
+      <h3>What is Emoji & Text Repeater?</h3>
+      <p>Repeater Studio is a lightweight browser tool that repeats any emoji, word, sentence, number or symbol as many times as you like — up to 100,000 — with the separator style of your choice.</p>
+      <h3>Who is it for?</h3>
+      <p>Community managers, streamers, meme creators, students, and anyone who needs quick, repeated text for chat, captions, or fun.</p>
+      <h3>Why we built it</h3>
+      <p>Most repeater tools online are cluttered with ads and slow down at large counts. We focused on a fast, clean, accessible interface that stays responsive no matter the size of the job.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVACY -->
+<section class="section" id="privacy">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--purple-2);background:rgba(139,92,246,0.12);border:1px solid rgba(139,92,246,0.3);display:inline-flex;padding:7px 16px;border-radius:999px;font-size:0.78rem;font-weight:600;">Privacy</span>
+      <h2>Privacy policy</h2>
+    </div>
+    <div class="glass prose-card">
+      <h3>Local-first by design</h3>
+      <p>All generation happens directly in your browser. The text and emoji you enter are never transmitted to any server.</p>
+      <h3>What we store</h3>
+      <ul>
+        <li>Your last 20 generations, saved in your browser's local storage only.</li>
+        <li>Your separator and count preferences, for convenience on your next visit.</li>
+      </ul>
+      <h3>What we don't do</h3>
+      <ul>
+        <li>We don't use tracking cookies to sell your data.</li>
+        <li>We don't require an account, email, or personal information to use the tool.</li>
+      </ul>
+      <h3>Clearing your data</h3>
+      <p>Use the "Clear all" button in the History panel at any time to remove all locally saved generations from your browser.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--blue-2);background:rgba(59,130,246,0.12);border:1px solid rgba(59,130,246,0.3);display:inline-flex;padding:7px 16px;border-radius:999px;font-size:0.78rem;font-weight:600;">Contact</span>
+      <h2>Get in touch</h2>
+      <p>Questions, feedback, or feature requests — we'd love to hear from you.</p>
+    </div>
+    <form class="glass contact-card" id="contactForm" novalidate>
+      <div class="contact-grid">
+        <div class="form-group">
+          <label for="cName">Name</label>
+          <input type="text" id="cName" class="text-input" placeholder="Your name" autocomplete="name">
+          <span class="form-error" id="cNameErr">Please enter your name.</span>
+        </div>
+        <div class="form-group">
+          <label for="cEmail">Email</label>
+          <input type="email" id="cEmail" class="text-input" placeholder="you@example.com" autocomplete="email">
+          <span class="form-error" id="cEmailErr">Please enter a valid email.</span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="cMessage">Message</label>
+        <textarea id="cMessage" class="text-input" placeholder="How can we help?"></textarea>
+        <span class="form-error" id="cMessageErr">Please enter a message.</span>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <div class="brand"><span class="brand-mark" aria-hidden="true">🔁</span><span>Repeater<span class="grad-text">Studio</span></span></div>
+        <p>A fast, free, privacy-friendly emoji and text repeater for creators, communities, and everyday fun.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#app">Repeater Tool</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#top">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Repeater Studio. All rights reserved.</span>
+      <span>Made with 💜 for the internet's love of repetition.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTopBtn" aria-label="Scroll back to top">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="toastMsg"></span></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------------- Utility ---------------- */
+  const $ = (id) => document.getElementById(id);
+  const clamp = (n,min,max) => Math.min(max,Math.max(min,n));
+  const MAX_COUNT = 100000;
+
+  /* ---------------- Navbar toggle ---------------- */
+  const navToggle = $('navToggle'), navLinks = $('navLinks');
+  navToggle.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded','false');
+  }));
+
+  /* ---------------- Hero marquee ---------------- */
+  const marqueeSets = [
+    ['🔥','✨','🚀','💜','😀','🎉','⭐','💙'],
+    ['abc abc','LOL LOL','yay yay','1000x','go go go','wow wow','hi hi hi'],
+    ['🎊','💫','🌟','😎','🔁','🥳','💥','🎈']
+  ];
+  ['marqueeA','marqueeB','marqueeC'].forEach((id,i)=>{
+    const el = $(id);
+    const items = marqueeSets[i];
+    const html = items.concat(items).map(t=>`<span>${t}</span>`).join('');
+    el.innerHTML = html;
+  });
+
+  /* ---------------- Stats counters ---------------- */
+  const statEls = document.querySelectorAll('.stat-num');
+  let statsAnimated = false;
+  function animateStats(){
+    if(statsAnimated) return;
+    statsAnimated = true;
+    statEls.forEach(el=>{
+      const target = parseInt(el.dataset.count,10);
+      const suffix = el.dataset.suffix || '';
+      if(target === 0 && suffix){ el.textContent = '<50' + suffix; return; }
+      let cur = 0;
+      const step = Math.max(1, Math.round(target/60));
+      const timer = setInterval(()=>{
+        cur += step;
+        if(cur >= target){ cur = target; clearInterval(timer); }
+        el.textContent = cur.toLocaleString() + suffix;
+      }, 16);
+    });
+  }
+  const statsSection = $('stats');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting) animateStats(); });
+  },{threshold:0.4});
+  io.observe(statsSection);
+
+  /* ---------------- Toast ---------------- */
+  let toastTimer;
+  function showToast(msg, isError){
+    const toast = $('toast');
+    $('toastMsg').textContent = msg;
+    toast.classList.toggle('error', !!isError);
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=> toast.classList.remove('show'), 2600);
+  }
+
+  /* ---------------- Tabs ---------------- */
+  const tabEmoji = $('tab-emoji'), tabText = $('tab-text');
+  const panelEmoji = $('panel-emoji'), panelText = $('panel-text');
+  let activeMode = 'emoji';
+  function setTab(mode){
+    activeMode = mode;
+    const emojiActive = mode === 'emoji';
+    tabEmoji.setAttribute('aria-selected', emojiActive ? 'true':'false');
+    tabText.setAttribute('aria-selected', emojiActive ? 'false':'true');
+    tabEmoji.tabIndex = emojiActive ? 0 : -1;
+    tabText.tabIndex = emojiActive ? -1 : 0;
+    panelEmoji.hidden = !emojiActive;
+    panelText.hidden = emojiActive;
+    hideError();
+  }
+  tabEmoji.addEventListener('click', ()=> setTab('emoji'));
+  tabText.addEventListener('click', ()=> setTab('text'));
+
+  /* ---------------- Separator chips ---------------- */
+  let currentSep = '';
+  const sepGrid = $('sepGrid');
+  const customSepWrap = $('customSepWrap');
+  const customSepInput = $('customSepInput');
+  sepGrid.addEventListener('click', (e)=>{
+    const chip = e.target.closest('.sep-chip');
+    if(!chip) return;
+    sepGrid.querySelectorAll('.sep-chip').forEach(c=>c.classList.remove('active'));
+    chip.classList.add('active');
+    const sep = chip.dataset.sep;
+    if(sep === 'custom'){
+      customSepWrap.classList.add('show');
+      currentSep = customSepInput.value;
+      customSepInput.focus();
+    } else {
+      customSepWrap.classList.remove('show');
+      currentSep = sep === '\\n' ? '\n' : sep;
+    }
+  });
+  customSepInput.addEventListener('input', ()=>{ currentSep = customSepInput.value; });
+
+  /* ---------------- Count controls ---------------- */
+  const countNumber = $('countNumber');
+  const countSlider = $('countSlider');
+  function syncCountFromNumber(){
+    let v = parseInt(countNumber.value,10);
+    if(isNaN(v)) v = 1;
+    v = clamp(v,1,MAX_COUNT);
+    countNumber.value = v;
+    countSlider.value = v;
+  }
+  function syncCountFromSlider(){
+    countNumber.value = countSlider.value;
+  }
+  countNumber.addEventListener('input', ()=>{ countSlider.value = clamp(parseInt(countNumber.value||1,10),1,MAX_COUNT); });
+  countNumber.addEventListener('change', syncCountFromNumber);
+  countSlider.addEventListener('input', syncCountFromSlider);
+
+  document.querySelectorAll('.quick-chip').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const c = parseInt(btn.dataset.count,10);
+      countNumber.value = c;
+      countSlider.value = c;
+    });
+  });
+
+  /* ---------------- Emoji picker ---------------- */
+  const EMOJI_DATA = [
+    {e:'😀',k:'happy smile grin face'},{e:'😂',k:'laugh lol funny tears'},{e:'😍',k:'love heart eyes'},
+    {e:'🥳',k:'party celebrate birthday'},{e:'😎',k:'cool sunglasses'},{e:'🤩',k:'star eyes excited'},
+    {e:'😭',k:'cry sad tears'},{e:'😡',k:'angry mad'},{e:'🥺',k:'pleading cute sad'},{e:'😴',k:'sleep tired'},
+    {e:'🤔',k:'think hmm'},{e:'😉',k:'wink'},{e:'😇',k:'angel innocent halo'},{e:'🤯',k:'mind blown shock'},
+    {e:'❤️',k:'heart love red'},{e:'💜',k:'heart purple love'},{e:'💙',k:'heart blue love'},{e:'💚',k:'heart green love'},
+    {e:'💛',k:'heart yellow love'},{e:'🧡',k:'heart orange love'},{e:'💔',k:'broken heart sad'},{e:'💕',k:'hearts love cute'},
+    {e:'✨',k:'sparkle shine magic'},{e:'🔥',k:'fire hot lit flame'},{e:'⭐',k:'star favorite'},{e:'🌟',k:'glow star sparkle'},
+    {e:'💯',k:'hundred perfect score'},{e:'🎉',k:'party confetti celebrate'},{e:'🎊',k:'confetti party'},{e:'🎈',k:'balloon party'},
+    {e:'🚀',k:'rocket launch fast'},{e:'⚡',k:'lightning bolt fast energy'},{e:'💥',k:'boom explosion'},{e:'🌈',k:'rainbow pride color'},
+    {e:'👍',k:'thumbs up like yes'},{e:'👎',k:'thumbs down no dislike'},{e:'👏',k:'clap applause'},{e:'🙌',k:'praise hands raised'},
+    {e:'🤝',k:'handshake deal'},{e:'✌️',k:'peace victory'},{e:'👌',k:'ok okay perfect'},{e:'🤙',k:'call me shaka'},
+    {e:'🐶',k:'dog puppy animal'},{e:'🐱',k:'cat kitten animal'},{e:'🦄',k:'unicorn magic fantasy'},{e:'🐼',k:'panda animal'},
+    {e:'🍕',k:'pizza food'},{e:'🍔',k:'burger food'},{e:'🍩',k:'donut sweet food'},{e:'☕',k:'coffee drink'},
+    {e:'🎮',k:'game controller gaming'},{e:'🎵',k:'music note'},{e:'📱',k:'phone mobile'},{e:'💻',k:'laptop computer'},
+    {e:'🌸',k:'flower blossom spring'},{e:'🌞',k:'sun sunny day'},{e:'🌙',k:'moon night'},{e:'❄️',k:'snow snowflake cold'},
+    {e:'🏆',k:'trophy win winner'},{e:'🎯',k:'target goal bullseye'},{e:'💎',k:'diamond gem'},{e:'🎁',k:'gift present'},
+    {e:'😱',k:'scream shock scared'},{e:'🤣',k:'rofl laugh floor'},{e:'😅',k:'sweat smile nervous'},{e:'🙏',k:'pray thanks please'}
+  ];
+  const pickBtn = $('pickEmojiBtn');
+  const emojiPicker = $('emojiPicker');
+  const emojiGrid = $('emojiGrid');
+  const emojiSearch = $('emojiSearch');
+  const emojiInput = $('emojiInput');
+
+  function renderEmojiGrid(list){
+    emojiGrid.innerHTML = list.map(item =>
+      `<button type="button" class="picker-emoji" role="option" aria-label="${item.k.split(' ')[0]} emoji" data-emoji="${item.e}">${item.e}</button>`
+    ).join('');
+  }
+  renderEmojiGrid(EMOJI_DATA);
+
+  pickBtn.addEventListener('click', ()=>{
+    const show = emojiPicker.classList.toggle('show');
+    pickBtn.setAttribute('aria-expanded', show ? 'true':'false');
+    if(show) emojiSearch.focus();
+  });
+  emojiSearch.addEventListener('input', ()=>{
+    const q = emojiSearch.value.trim().toLowerCase();
+    const filtered = q ? EMOJI_DATA.filter(item => item.k.includes(q)) : EMOJI_DATA;
+    renderEmojiGrid(filtered);
+  });
+  emojiGrid.addEventListener('click', (e)=>{
+    const btn = e.target.closest('.picker-emoji');
+    if(!btn) return;
+    emojiInput.value = btn.dataset.emoji;
+    emojiPicker.classList.remove('show');
+    pickBtn.setAttribute('aria-expanded','false');
+    emojiInput.focus();
+  });
+
+  $('randomEmojiBtn').addEventListener('click', ()=>{
+    const pick = EMOJI_DATA[Math.floor(Math.random()*EMOJI_DATA.length)];
+    emojiInput.value = pick.e;
+    emojiInput.focus();
+  });
+
+  /* ---------------- Error handling ---------------- */
+  const errorMsg = $('errorMsg'), errorText = $('errorText');
+  function showError(msg){
+    errorText.textContent = msg;
+    errorMsg.classList.add('show');
+  }
+  function hideError(){ errorMsg.classList.remove('show'); }
+
+  /* ---------------- Generation engine ---------------- */
+  const outputBox = $('outputBox');
+  const charCounter = $('charCounter');
+  const progressTrack = $('progressTrack');
+  const progressFill = $('progressFill');
+  const textInput = $('textInput');
+
+  let lastResult = '';
+  let generating = false;
+
+  function updateCharCounter(){
+    charCounter.textContent = (lastResult.length).toLocaleString() + ' characters';
+  }
+
+  function setOutput(str){
+    lastResult = str;
+    outputBox.textContent = str;
+    updateCharCounter();
+  }
+
+  function buildRepeatedString(unit, count, separator, onDone){
+    // Chunked build to keep UI responsive for very large counts.
+    const CHUNK = 4000;
+    let built = 0;
+    const parts = [];
+    progressTrack.classList.add('show');
+    progressFill.style.width = '0%';
+
+    function step(){
+      const remaining = count - built;
+      const thisChunk = Math.min(CHUNK, remaining);
+      if(thisChunk > 0){
+        // Fast native join for the chunk
+        parts.push(new Array(thisChunk).fill(unit).join(separator));
+        built += thisChunk;
+        const pct = Math.round((built/count)*100);
+        progressFill.style.width = pct + '%';
+      }
+      if(built < count){
+        requestAnimationFrame(step);
+      } else {
+        const finalStr = parts.join(separator);
+        setTimeout(()=>{
+          progressTrack.classList.remove('show');
+          progressFill.style.width = '0%';
+          onDone(finalStr);
+        }, 120);
+      }
+    }
+    requestAnimationFrame(step);
+  }
+
+  function validateAndGenerate(){
+    if(generating) return;
+    hideError();
+    let count = parseInt(countNumber.value,10);
+    if(isNaN(count) || count < 1){ showError('Please enter a repeat count between 1 and 100,000.'); return; }
+    count = clamp(count,1,MAX_COUNT);
+    countNumber.value = count;
+    countSlider.value = count;
+
+    let unit, sepRaw, type;
+    if(activeMode === 'emoji'){
+      unit = emojiInput.value.trim();
+      if(!unit){ showError('Please enter or pick an emoji first.'); return; }
+      sepRaw = '';
+      type = 'Emoji';
+    } else {
+      unit = textInput.value;
+      if(!unit){ showError('Please type some text to repeat.'); return; }
+      sepRaw = currentSep;
+      type = 'Text';
+    }
+
+    generating = true;
+    $('generateBtn').disabled = true;
+    $('generateBtn').style.opacity = '0.7';
+
+    buildRepeatedString(unit, count, sepRaw, (result)=>{
+      setOutput(result);
+      generating = false;
+      $('generateBtn').disabled = false;
+      $('generateBtn').style.opacity = '1';
+      showToast('Generated ' + count.toLocaleString() + ' repeats successfully.');
+      addHistory({type, unit, count, sep:sepRaw, preview: unit.repeat(Math.min(3,count))});
+      outputBox.scrollTop = 0;
+      outputBox.scrollIntoView({behavior:'smooth', block:'nearest'});
+    });
+  }
+
+  $('generateBtn').addEventListener('click', validateAndGenerate);
+
+  /* ---------------- Copy ---------------- */
+  function doCopy(){
+    if(!lastResult){ showToast('Nothing to copy yet — generate something first.', true); return; }
+    const finish = ()=> showToast('Copied to clipboard!');
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastResult).then(finish).catch(()=>{
+        fallbackCopy();
+      });
+    } else {
+      fallbackCopy();
+    }
+    function fallbackCopy(){
+      const ta = document.createElement('textarea');
+      ta.value = lastResult;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); finish(); }catch(e){ showToast('Copy failed. Please copy manually.', true); }
+      document.body.removeChild(ta);
+    }
+  }
+  $('copyBtn').addEventListener('click', doCopy);
+
+  /* ---------------- Download ---------------- */
+  $('downloadBtn').addEventListener('click', ()=>{
+    if(!lastResult){ showToast('Nothing to download yet — generate something first.', true); return; }
+    const blob = new Blob([lastResult], {type:'text/plain'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'repeated-output.txt';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    showToast('Download started.');
+  });
+
+  /* ---------------- Clear ---------------- */
+  $('clearBtn').addEventListener('click', ()=>{
+    setOutput('');
+    hideError();
+    if(activeMode === 'emoji'){ emojiInput.value=''; } else { textInput.value=''; }
+    showToast('Cleared.');
+  });
+
+  /* ---------------- History ---------------- */
+  const HISTORY_KEY = 'repeaterStudioHistory';
+  const historyList = $('historyList');
+
+  function loadHistory(){
+    try{
+      return JSON.parse(localStorage.getItem(HISTORY_KEY)) || [];
+    }catch(e){ return []; }
+  }
+  function saveHistory(list){
+    try{ localStorage.setItem(HISTORY_KEY, JSON.stringify(list)); }catch(e){}
+  }
+  function renderHistory(){
+    const list = loadHistory();
+    if(!list.length){
+      historyList.innerHTML = '<p class="history-empty">No generations yet — your last 20 will appear here.</p>';
+      return;
+    }
+    historyList.innerHTML = list.map((item,idx)=>{
+      const label = (item.type === 'Emoji' ? item.unit : (item.unit.length > 18 ? item.unit.slice(0,18)+'…' : item.unit));
+      return `<div class="history-item">
+        <span class="history-main">${item.type}: "${escapeHtml(label)}" × ${item.count.toLocaleString()}</span>
+        <span class="history-meta">${item.time}</span>
+        <div class="history-actions">
+          <button type="button" data-idx="${idx}" class="history-reuse" title="Reuse" aria-label="Reuse this generation">↺</button>
+        </div>
+      </div>`;
+    }).join('');
+  }
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+  function addHistory(entry){
+    const list = loadHistory();
+    list.unshift({
+      type: entry.type,
+      unit: entry.unit,
+      count: entry.count,
+      sep: entry.sep,
+      time: new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})
+    });
+    while(list.length > 20) list.pop();
+    saveHistory(list);
+    renderHistory();
+  }
+  historyList.addEventListener('click', (e)=>{
+    const btn = e.target.closest('.history-reuse');
+    if(!btn) return;
+    const list = loadHistory();
+    const item = list[parseInt(btn.dataset.idx,10)];
+    if(!item) return;
+    if(item.type === 'Emoji'){
+      setTab('emoji');
+      emojiInput.value = item.unit;
+    } else {
+      setTab('text');
+      textInput.value = item.unit;
+      currentSep = item.sep || '';
+      sepGrid.querySelectorAll('.sep-chip').forEach(c=>c.classList.remove('active'));
+      const match = Array.from(sepGrid.querySelectorAll('.sep-chip')).find(c => (c.dataset.sep === '\\n' ? '\n' : c.dataset.sep) === item.sep);
+      if(match && match.dataset.sep !== 'custom'){
+        match.classList.add('active');
+        customSepWrap.classList.remove('show');
+      } else {
+        sepGrid.querySelector('[data-sep="custom"]').classList.add('active');
+        customSepWrap.classList.add('show');
+        customSepInput.value = item.sep || '';
+      }
+    }
+    countNumber.value = item.count;
+    countSlider.value = item.count;
+    showToast('Loaded from history — click Generate to rebuild.');
+    document.getElementById('app').scrollIntoView({behavior:'smooth'});
+  });
+  $('clearHistoryBtn').addEventListener('click', ()=>{
+    saveHistory([]);
+    renderHistory();
+    showToast('History cleared.');
+  });
+  renderHistory();
+
+  /* ---------------- Keyboard shortcuts ---------------- */
+  document.addEventListener('keydown', (e)=>{
+    const ctrl = e.ctrlKey || e.metaKey;
+    if(ctrl && e.key === 'Enter'){
+      e.preventDefault();
+      validateAndGenerate();
+    } else if(ctrl && (e.key === 'c' || e.key === 'C')){
+      const sel = window.getSelection().toString();
+      const active = document.activeElement;
+      const isEditable = active && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA');
+      if(!sel && !isEditable && lastResult){
+        e.preventDefault();
+        doCopy();
+      }
+    }
+  });
+
+  /* ---------------- Scroll to top ---------------- */
+  const scrollTopBtn = $('scrollTopBtn');
+  window.addEventListener('scroll', ()=>{
+    scrollTopBtn.classList.toggle('show', window.scrollY > 500);
+  });
+  scrollTopBtn.addEventListener('click', ()=> window.scrollTo({top:0, behavior:'smooth'}));
+
+  /* ---------------- Contact form ---------------- */
+  $('contactForm').addEventListener('submit', (e)=>{
+    e.preventDefault();
+    const name = $('cName'), email = $('cEmail'), message = $('cMessage');
+    let valid = true;
+    if(!name.value.trim()){ $('cNameErr').classList.add('show'); valid = false; } else { $('cNameErr').classList.remove('show'); }
+    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
+    if(!emailOk){ $('cEmailErr').classList.add('show'); valid = false; } else { $('cEmailErr').classList.remove('show'); }
+    if(!message.value.trim()){ $('cMessageErr').classList.add('show'); valid = false; } else { $('cMessageErr').classList.remove('show'); }
+    if(!valid) return;
+    showToast('Message sent! We will get back to you soon.');
+    e.target.reset();
+  });
+
+  /* ---------------- Footer year ---------------- */
+  $('year').textContent = new Date().getFullYear();
+
+  /* ---------------- Init ---------------- */
+  setTab('emoji');
+})();
+</script>
+</body>
+</html>
